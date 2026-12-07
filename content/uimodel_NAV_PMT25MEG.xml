@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="NAV_PMT25MEG" info="Adatszolgáltatás a pénzmosás és a terrorizmus finanszírozása megelőzéséről és megakadályozásáról szóló 2017. évi LIII. törvény 42. §(2) bekezdésében meghatározott megkeresés teljesítése érdekében" mainDocumentId="NAV_PMT25MEG" major="0" minor="4" mukodesiMod="NORMAL" name="NAV_PMT25MEG" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="NAV_PMT25MEG" webName="NAV_PMT25MEG" webOnell="false">
+    <Form id="NAV_PMT25MEG" name="NAV_PMT25MEG" webDefaultLength="4" webInfo="NAV_PMT25MEG" webName="NAV_PMT25MEG">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+            <ATTACHEMENT id="1" description="Csatolmány" required="0" min_count="0" max_count="0" file_extensions="*"/>
+        </Attachements>
+        <AutAttachements>
+            <ATTACHEMENT type="1" description="Automatikus csatolmány (1)" id="1"/>
+        </AutAttachements>
+        <FieldGroup defaultGroup="false" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120002" name="Megkeresés alapadatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001E001A</Fid>
+            <Fid>0A0001E002A</Fid>
+            <Fid>0A0001E003A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG1_G1_I1_IGH1">
+                        <Field id="0A0001C001A" label="Pénzmosás és Terrorizmusfinanszírozás Elleni Iroda iktatószáma:" labelGrid="3" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="pmt_iktsz1" webLength="1" wId="FG1_G1_I1_IGH1_F1" calculated="true" default="false" irids="8" mask="#####" maxLength="5" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="true" grid="1" type="INLINE_GROUP_HORIZONTAL">
+                        <Field id="120005" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="-" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="0A0001C002A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="pmt_iktsz2" webLength="1" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" mask="#" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                        <Field id="120006" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="-" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G1_I1_IG5">
+                        <Field id="0A0001C003A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="pmt_iktsz3" webLength="1" wId="FG1_G1_I1_IG5_F1" calculated="false" default="false" irids="8" mask="####" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                        <Field id="120007" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="-" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G1_I1_IG7">
+                        <Field id="0A0001C004A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="pmt_iktsz4" webLength="1" wId="FG1_G1_I1_IG7_F1" calculated="false" default="false" irids="8" mask="###" maxLength="3" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                        <Field id="120008" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="-" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G1_I1_IG9">
+                        <Field id="0A0001C005A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="pmt_iktsz5" webLength="1" wId="FG1_G1_I1_IG9_F1" calculated="false" default="false" irids="8" mask="#####" maxLength="5" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG1_V2">
+                <Field id="0A0001C006A" label="Adószám:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoig" webLength="4" wId="FG1_V2_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            </Layout>
+            <Layout grid="6" longLabel="false" type="VERTICAL" wId="FG1_V3">
+                <Field id="0A0001D001A" label="Szolgáltató neve:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="szolg_nev" webLength="6" wId="FG1_V3_F1" calculated="false" default="false" irids="8" maxLength="60" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG1_V4">
+                <Field id="0A0001E001A" label="Szolgáltatónál alkalmazott azonosító:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="szolg_azon" webLength="4" wId="FG1_V4_F1" calculated="false" default="false" irids="8" maxLength="30" metaType="1"/>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG1_V5">
+                <Field id="0A0001E002A" label="Szolgáltató részéről felmerült egyéb adat, tény, körülmény:" labelPosition="TOP" mandatory="false" readonly="false" rows="6" searcher="false" type="TEXTAREA" vid="szolg_teny" webLength="12" calculated="false" default="false" irids="8" maxLength="999" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG1_V6">
+                <Field id="0A0001E003A" label="Csatolt mellékletek száma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="csatolmányok" webLength="4" wId="FG1_V6_F1" calculated="false" default="false" irids="3" mask="##" maxLength="2" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120001" leaf="true" name="Megkeresés" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>8</CalcId>
+            <Msg>A mellékletek száma nem egyezik meg a csatolt mellékletek számával! Kérem ellenőrizze! (Hibakód=&lt;8&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>2</CalcId>
+            <Msg>tiltéstöröl ( pmt_iktsz2 = "i" , "pmt_iktsz4" ) (Hibakód=&lt;2/&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>3</CalcId>
+            <Msg>Teljes hosszon kitöltendő! (Hibakód=&lt;3&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>4</CalcId>
+            <Msg>Teljes hosszon kitöltendő! (Hibakód=&lt;4&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>5</CalcId>
+            <Msg>Kitöltendő! (Hibakód=&lt;5&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="fatalerror">
+            <CalcId>6</CalcId>
+            <Msg>Teljes hosszon kitöltendő! (Hibakód=&lt;6&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>100005</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <ValuesList id="6810960" index="1">
+            <List>á</List>
+            <List>i</List>
+            <Value>á</Value>
+            <Value>i</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
