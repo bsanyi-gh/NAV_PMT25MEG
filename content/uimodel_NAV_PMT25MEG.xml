@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_PMT25MEG" info="Adatszolgáltatás a pénzmosás és a terrorizmus finanszírozása megelőzéséről és megakadályozásáról szóló 2017. évi LIII. törvény 42. §(2) bekezdésében meghatározott megkeresés teljesítése érdekében" mainDocumentId="NAV_PMT25MEG" major="0" minor="4" mukodesiMod="NORMAL" name="NAV_PMT25MEG" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="NAV_PMT25MEG" webName="NAV_PMT25MEG" webOnell="false">
-    <Form id="NAV_PMT25MEG" name="NAV_PMT25MEG" webDefaultLength="4" webInfo="NAV_PMT25MEG" webName="NAV_PMT25MEG">
+<WebUIModel csempeMod="MENU" id="NAV_PMT25MEG" info="Adatszolgáltatás a pénzmosás és a terrorizmus finanszírozása megelőzéséről és megakadályozásáról szóló 2017. évi LIII. törvény 42. §(2) bekezdésében meghatározott megkeresés teljesítése érdekében" mainDocumentId="NAV_PMT25MEG" major="0" minor="5" mukodesiMod="NORMAL" name="NAV_PMT25MEG" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="PMT25MEG - Adatszolgáltatás a pénzmosás és a terrorizmus finanszírozása megelőzéséről és megakadályozásáról szóló 2017. évi LIII. törvény 42. § (2) bekezdésében meghatározott megkeresés teljesítése érdekében" webName="NAV_PMT25MEG" webOnell="false">
+    <Form id="NAV_PMT25MEG" name="NAV_PMT25MEG" webDefaultLength="4" webInfo="PMT25MEG - Adatszolgáltatás a pénzmosás és a terrorizmus finanszírozása megelőzéséről és megakadályozásáról szóló 2017. évi LIII. törvény 42. § (2) bekezdésében meghatározott megkeresés teljesítése érdekében" webName="NAV_PMT25MEG">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
             <TileAssistants/>
